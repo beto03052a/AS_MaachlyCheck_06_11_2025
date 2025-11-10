@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MachlyCheck+</string>
+    <string name="btn_check_in">Registrar Check-in</string>
+    <string name="btn_map">Ver Ubicación</string>
+    <string name="btn_sensors">Ver Sensores</string>
+    <string name="btn_history">Historial</string>
+    <string name="title_checkin">Check-in (Cámara + ML Kit)</string>
+    <string name="title_map">Ubicación Actual</string>
+    <string name="title_sensors">Sensores</string>
+    <string name="title_history">Historial</string>
+    <string name="Api_key">AIzaSyDiHCfCjzf-C8A8ZaYPknAQEoJ_WYTxhhk</string>
+</resources>

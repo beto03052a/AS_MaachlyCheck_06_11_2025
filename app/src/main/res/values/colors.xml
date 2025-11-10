@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/colors.xml -->
+<resources>
+    <color name="orange_500">#FFA726</color>
+    <color name="orange_700">#F57C00</color>
+    <color name="green_500">#66BB6A</color>
+    <color name="green_700">#388E3C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
+
